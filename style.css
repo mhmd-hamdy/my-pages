@@ -1,0 +1,239 @@
+/* universal selector */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+body {
+    background-color: #021517;
+    /* background-color: #183153; */
+
+}
+
+
+
+.content {
+  text-align: center;
+  height: 100vh;
+  width: 100%;
+}
+
+
+.img1 {
+  position: relative;
+  top: 10px;
+  margin: auto;
+  width: 25%;
+  height: 40vh;
+  background-image: url(images/Picsart_1.jpg);
+  border-top-right-radius: 5px;
+  border-top-left-radius: 50%;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 50%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  box-shadow: 1px -1px 40px #f2ff00;
+  transition: 0.5s;
+}
+
+
+.img1:hover {
+  background-image: url(images/1.png);
+  box-shadow: 1px -1px 40px #00fff7;
+  transform: scale(1.2);
+  transition-timing-function: ease-in-out;
+}
+
+.name, .address, .my-job {
+  position: relative;
+  top: 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 5px 0;
+  width: 50%;
+  margin: auto;
+  margin-top: 7px;
+  background-color: #000000;
+  font-size: 21px;
+  text-shadow: 1px -1px 7px #c3ff00;
+  box-shadow: 1px -1px 7px #05ee5e;
+  border-radius: 100px;
+  color: #00ffff;
+  transition: 0.5s;
+}
+
+.name:hover, .address:hover, .my-job:hover{
+  box-shadow: 1px -1px 14px #cfee05;
+  text-shadow: 1px -1px 7px #00ddff;
+  color: #fff700;
+  transform: scale(1.2);
+  transition-timing-function: ease-in-out;
+  
+}
+
+
+.details{
+  padding: 10px 0;
+}
+
+.clear {
+  float: both;
+}
+
+.links{
+  
+  width: 100%;
+  height: 20vh;
+}
+
+.links li {
+  display: inline-block;
+  list-style-type: none;
+  width: 40%;
+  margin-top: 5px;
+  padding: 10px;
+  border-radius: 100px;
+  text-align: center;
+  background-color: #000000;
+  box-shadow: 1px -1px 7px #05ee5e88;
+
+  transition: 0.5s;
+}
+
+.links li:hover{
+  box-shadow: 1px -1px 14px #cfee0585;
+  text-shadow: 1px -1px 7px #00ddff7b;
+  transform: scale(1.2);
+  transition-timing-function: ease-in-out;
+  
+}
+
+.links a {
+  text-shadow: 1px -1px 7px #c3ff0074;
+  box-shadow: 1px -1px 7px #05ee5e88;
+  border-radius: 100px;
+  color: #00ffff;
+  background-color: #000000;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-decoration: none;
+  transition: 0.5s;
+}
+
+.links a:hover{
+  color: #e5ff00;
+  box-shadow: 1px -1px 14px #cfee0585;
+  text-shadow: 1px -1px 7px #00ddff7b;
+  transition-timing-function: ease-in-out;
+
+}
+
+@media screen and (min-width:992px) {
+  .img1{
+    width: 25%;
+    height: 40vh;
+  }
+
+  
+
+}
+
+
+@media screen and (max-width:992px) and (min-width:768px) {
+  .img1{
+    width: 40%;
+  }
+}
+
+
+@media screen and (max-width:768px) and (min-width:567px) {
+  .img1{    
+    width: 40%;
+    height: 30vh;
+    margin-bottom: 15px;
+  }
+
+  .name, .address, .my-job {
+    width: 80%;
+    height: 40px;
+    margin: auto;
+  }
+  
+}
+
+
+@media screen and (max-width:567px) and (min-width:400px) {
+  .img1 {
+    width: 50%;
+    height: 35vh;
+    margin-bottom: 15px;
+  }
+
+
+  .name, .address, .my-job {
+    width: 80%;
+    margin: auto;
+    margin-top: 5px;
+  }
+
+}
+
+
+@media screen and (max-width:400px) and (min-width:270px) {
+  .img1{
+    width: 50%;
+    height: 30vh;
+  }
+
+  .name, .address, .my-job {
+    width: 80%;
+    font-size: 15px;
+  }
+
+  .links a{
+  letter-spacing: 1px;
+    font-size: 15px;
+  }
+}
+
+@media screen and (max-width:270px) and (min-width:235px) {
+  .img1{
+    width: 50%;
+    height: 20vh;
+  }
+
+  .name, .address, .my-job {
+    width: 80%;
+    font-size: 13px;
+  }
+
+  .links a{
+  letter-spacing: 1px;
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width:235px) {
+  .img1{
+    width: 50%;
+    height: 17vh;
+  }
+
+  .name, .address, .my-job {
+    width: 80%;
+    font-size: 13px;
+  }
+
+  .links a{
+  letter-spacing: 1px;
+  font-size: 10px;
+
+
+  }
+}
+
+
